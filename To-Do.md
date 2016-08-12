@@ -1,2 +1,5 @@
 - [ ] style the home page / portfolio
+- [ ] style the "notes"
+- [ ] create a proper navigation
+  - [ ] make responsive
 - [ ] Get a proper colour palette.
