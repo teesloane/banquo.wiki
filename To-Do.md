@@ -1,0 +1,2 @@
+- [ ] style the home page / portfolio
+- [ ] Get a proper colour palette.
